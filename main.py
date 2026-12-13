@@ -1,9 +1,9 @@
 import os
 
 # Wizard apology note entry: writes the entry text to entry.txt.
-# Version v3.
+# Version v4.
 
-ENTRY = "Dear Mint, Sorry. I planted you beside the sage \"for company\" knowing exactly what mint does. The sage has filed a complaint; the thyme is in witness protection. I've given you your own pot, your own shelf, and a formal boundary. You are not a weed. You are a strong personality I housed badly. —Your wizard"
+ENTRY = "Dear Rosemary, Forgive the translation spell. I wanted to hear the garden; I did not expect you to repeat, in my own voice, everything I said about the neighbours. You were only quoting. I've lifted the charm, apologised to Mrs. Hart myself, and moved you out of earshot of my worst opinions. You kept my secrets better than I did. —Your sorry wizard"
 
 assert 1 <= len(ENTRY) <= 500, len(ENTRY)
 
